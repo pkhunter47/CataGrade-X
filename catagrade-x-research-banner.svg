@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">CataGrade-X research banner</title>
+  <desc id="desc">An animated, abstract fundus-inspired iris and multiscale model pathway. Decorative research artwork, not a study image or result.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1c2c"/>
+      <stop offset="1" stop-color="#101331"/>
+    </linearGradient>
+    <radialGradient id="iris">
+      <stop offset="0" stop-color="#10243b"/>
+      <stop offset="0.28" stop-color="#16c7bd"/>
+      <stop offset="0.58" stop-color="#25759a"/>
+      <stop offset="0.82" stop-color="#b98c4a"/>
+      <stop offset="1" stop-color="#142c40"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#37e4d0"/>
+      <stop offset="1" stop-color="#7aa7ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe3a4"/>
+      <stop offset="1" stop-color="#f2a65a"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8ccde0" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect x="0" y="0" width="1200" height="360" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <circle cx="265" cy="182" r="195" fill="#15bdb0" opacity=".05"/>
+    <circle cx="1030" cy="330" r="260" fill="#6386ff" opacity=".055"/>
+    <path d="M0 292 C180 246 312 335 481 291 S782 262 940 300 S1104 305 1200 270" fill="none" stroke="#42d7cd" stroke-opacity=".11" stroke-width="1"/>
+    <g opacity=".5" fill="none" stroke="#50c8d2" stroke-width="1">
+      <path d="M65 68L123 104L186 70L237 116M81 250L143 218L205 252L250 220"/>
+      <path d="M370 54L411 85L455 53M393 292L435 258L479 283"/>
+      <path d="M725 64L779 98L838 66M743 281L792 246L856 283"/>
+      <path d="M1008 76L1058 110L1110 78M1003 260L1060 226L1124 260"/>
+    </g>
+    <g fill="#61e5dc">
+      <circle cx="65" cy="68" r="2.5"/><circle cx="123" cy="104" r="2"/><circle cx="186" cy="70" r="2.5"/><circle cx="237" cy="116" r="2"/>
+      <circle cx="81" cy="250" r="2"/><circle cx="143" cy="218" r="2.5"/><circle cx="205" cy="252" r="2"/><circle cx="250" cy="220" r="2.5"/>
+      <circle cx="370" cy="54" r="2"/><circle cx="455" cy="53" r="2.5"/><circle cx="435" cy="258" r="2"/>
+      <circle cx="725" cy="64" r="2.5"/><circle cx="838" cy="66" r="2"/><circle cx="856" cy="283" r="2.5"/>
+      <circle cx="1008" cy="76" r="2"/><circle cx="1110" cy="78" r="2.5"/><circle cx="1124" cy="260" r="2"/>
+    </g>
+
+    <!-- Abstract fundus-inspired focal illustration -->
+    <g transform="translate(265 180)">
+      <ellipse rx="152" ry="104" fill="#081725" stroke="#65e8dc" stroke-opacity=".55" stroke-width="1.5"/>
+      <ellipse rx="139" ry="92" fill="none" stroke="#5eddd5" stroke-opacity=".22" stroke-width="1"/>
+      <g opacity=".68" fill="none" stroke="#f0b768" stroke-linecap="round">
+        <path d="M0 0C-31-20-54-42-88-53M-14-8C-53-6-83 8-117 24M-6 16C-35 41-50 59-62 78M8-8C40-35 72-52 109-57M11 4C54 5 88 20 122 40M7 15C35 42 53 59 73 77" stroke-width="2"/>
+        <path d="M-88-53l-13-18m-16 42l-20-2m75 31l-11 20m155-77l14-18m-10 61l21 9m-82 38l4 21" stroke-width="1.3"/>
+      </g>
+      <circle r="61" fill="url(#iris)" opacity=".96"/>
+      <circle r="46" fill="none" stroke="#d6f8ef" stroke-opacity=".34" stroke-width="1"/>
+      <g fill="none" stroke="#c5fff3" stroke-opacity=".46" stroke-width="1">
+        <path d="M0-58V-42M41-41L30-30M58 0H42M41 41L30 30M0 58V42M-41 41L-30 30M-58 0H-42M-41-41L-30-30"/>
+      </g>
+      <circle r="24" fill="#06101c" stroke="#b5fff4" stroke-opacity=".78" stroke-width="1.5"/>
+      <circle r="8" fill="#02060b"/>
+      <circle cx="-7" cy="-8" r="3" fill="#fff" opacity=".8"/>
+      <circle r="77" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="42 440" filter="url(#glow)">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="91" fill="none" stroke="#6ce6dc" stroke-opacity=".3" stroke-width="1" stroke-dasharray="2 8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="38s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse rx="153" ry="105" fill="none" stroke="#76f1e3" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray="72 580" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" from="0" to="-652" dur="9s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle r="3" fill="#fbe2a1" filter="url(#glow)">
+        <animateMotion path="M-145 0 A145 98 0 1 1 145 0 A145 98 0 1 1 -145 0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Research identity -->
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="490" y="88" fill="#8cece0" font-size="13" font-weight="700" letter-spacing="3">MEDICAL IMAGING RESEARCH</text>
+      <text x="486" y="139" fill="#f4f8ff" font-size="42" font-weight="750" letter-spacing="1">CATAGRADE-X</text>
+      <text x="490" y="170" fill="#b4c5d8" font-size="16" letter-spacing=".6">MULTISCALE TRANSFER FOR CATARACT GRADING</text>
+      <rect x="490" y="193" width="155" height="27" rx="13.5" fill="#113d42" stroke="#35d6c6" stroke-opacity=".65"/>
+      <circle cx="507" cy="206.5" r="4" fill="#55f0c8">
+        <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="519" y="211" fill="#a8fff0" font-size="11" font-weight="700" letter-spacing="1.6">ONGOING STUDY</text>
+      <text x="490" y="247" fill="#d1dae8" font-size="13">Fundus photograph</text>
+      <text x="490" y="268" fill="#8ea1b7" font-size="11">binary transfer → ordered grades → severity estimate</text>
+    </g>
+
+    <!-- Model pathway cards -->
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <g transform="translate(490 296)">
+        <rect width="130" height="42" rx="9" fill="#101e2c" stroke="#31596a"/>
+        <circle cx="17" cy="21" r="6" fill="#f3b35f"/>
+        <text x="31" y="19" fill="#edf5fb" font-size="10" font-weight="700">FUNDUS</text>
+        <text x="31" y="31" fill="#8ea6b8" font-size="9">image input</text>
+      </g>
+      <path d="M625 317h28" stroke="#57dace" stroke-width="1.5" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/>
+      </path>
+      <g transform="translate(658 296)">
+        <rect width="143" height="42" rx="9" fill="#101e2c" stroke="#31596a"/>
+        <circle cx="17" cy="21" r="6" fill="#56d7ce"/>
+        <text x="31" y="19" fill="#edf5fb" font-size="10" font-weight="700">MULTISCALE</text>
+        <text x="31" y="31" fill="#8ea6b8" font-size="9">feature transfer</text>
+      </g>
+      <path d="M806 317h28" stroke="#57dace" stroke-width="1.5" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/>
+      </path>
+      <g transform="translate(839 296)">
+        <rect width="135" height="42" rx="9" fill="#101e2c" stroke="#31596a"/>
+        <circle cx="17" cy="21" r="6" fill="#7a9dff"/>
+        <text x="31" y="19" fill="#edf5fb" font-size="10" font-weight="700">5 GRADES</text>
+        <text x="31" y="31" fill="#8ea6b8" font-size="9">ordered output</text>
+      </g>
+      <path d="M979 317h28" stroke="#57dace" stroke-width="1.5" stroke-dasharray="4 4">
+        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/>
+      </path>
+      <g transform="translate(1012 296)">
+        <rect width="148" height="42" rx="9" fill="#101e2c" stroke="#31596a"/>
+        <circle cx="17" cy="21" r="6" fill="#f1c86c"/>
+        <text x="31" y="19" fill="#edf5fb" font-size="10" font-weight="700">SEVERITY</text>
+        <text x="31" y="31" fill="#8ea6b8" font-size="9">continuous estimate</text>
+      </g>
+    </g>
+    <text x="1080" y="55" fill="#8199af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.5">PROTIK BISWAS · RESEARCH</text>
+  </g>
+</svg>
