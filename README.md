@@ -1,5 +1,7 @@
 # CataGrade-X: Multiscale Transfer for Joint Cataract Grading and Severity Estimation from Fundus Photographs
 
+![Animated decorative CataGrade-X illustration — not a study image or result](catagrade-x-animated.gif)
+
 **Status: Ongoing research**
 
 CataGrade-X investigates how color fundus photographs can support both ordered cataract grading and severity estimation.
