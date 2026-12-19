@@ -1,0 +1,1 @@
+Seed 2026 only: accuracy 73.80%; within-one-grade 97.33%. Not the three-seed mean.

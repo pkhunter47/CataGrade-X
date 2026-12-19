@@ -1,0 +1,17 @@
+\begin{tabular}{llrlrrl}
+\toprule
+model & backbone & ms & init & ordinal & regression & family \\
+\midrule
+A0\_swin\_softmax & swin\_tiny\_patch4\_window7\_224.ms\_in1k & True & swin\_t\_erm & False & False & transformer \\
+A1\_swin\_softmax\_DG & swin\_tiny\_patch4\_window7\_224.ms\_in1k & True & swin\_t\_dg & False & False & transformer \\
+A2\_swin\_ordinal & swin\_tiny\_patch4\_window7\_224.ms\_in1k & True & swin\_t\_erm & True & False & transformer \\
+A3\_swin\_joint & swin\_tiny\_patch4\_window7\_224.ms\_in1k & True & swin\_t\_erm & True & True & transformer \\
+A4\_swin\_joint\_DG & swin\_tiny\_patch4\_window7\_224.ms\_in1k & True & swin\_t\_dg & True & True & transformer \\
+B1\_resnet50\_softmax & resnet50.a1\_in1k & False & resnet50\_erm & False & False & cnn \\
+B2\_efficientnet\_b0\_softmax & efficientnet\_b0.ra\_in1k & False & efficientnet\_b0\_erm & False & False & cnn \\
+B3\_mobilenetv3\_softmax & mobilenetv3\_large\_100.ra\_in1k & False & mobilenetv3\_erm & False & False & cnn \\
+B4\_convnext\_t\_softmax & convnext\_tiny.fb\_in1k & False & convnext\_t\_erm & False & False & transformer \\
+B4o\_convnext\_t\_ordinal & convnext\_tiny.fb\_in1k & False & convnext\_t\_erm & True & False & transformer \\
+B5\_vit\_b16\_softmax & vit\_base\_patch16\_224.augreg\_in21k\_ft\_in1k & False & vit\_b16\_erm & False & False & transformer \\
+\bottomrule
+\end{tabular}

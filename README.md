@@ -20,6 +20,18 @@ The manuscript evaluates the approach on the Cataract Severity and Diagnostic Im
 - `catareg-all-seed.ipynb` — original all-seed experiment notebook.
 - Full reports and experiment outputs are attached to the [research materials pre-release](https://github.com/pkhunter47/CataGrade-X/releases/tag/research-materials-2026-12).
 
+## Experimental revision and reproducibility
+
+The [revision research package](revision/README.md) contains seven source notebooks, deduplicated aggregate experiment tables (CSV and LaTeX), and aggregate result figures. It covers the targeted recovery runs, matched multiscale versus single-scale control, ConvNeXt-T joint baseline, calibration, uncertainty/referral, robustness, and image-format and field-of-view sensitivity analyses.
+
+- [Training and analysis notebooks](revision/notebooks/)
+- [Consolidated severity results](revision/results/final_revision/tables/severity_main.csv)
+- [ConvNeXt-T joint comparison](revision/results/convnext_joint/convnext_joint_comparison_summary.csv)
+- [Aggregate severity MAE figure](revision/results/final_revision/figures/severity_mae.png)
+- [Artifact source manifest](revision/results/source_manifest.csv)
+
+Historical results and newly recovered or retrained experiments are reported separately. The materials are research evidence, not a clinical validation or an independent replication. Image-level data, fundus examples, and confidential correspondence are not included in this public revision.
+
 ## Project status
 
 This work is ongoing and under journal consideration. The release is marked as a pre-release because the research is not final. Journal acceptance has not been claimed.

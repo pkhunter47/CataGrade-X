@@ -1,0 +1,15 @@
+split,source,label,n
+external_test,RETINA,0,285
+external_test,RETINA,1,9
+internal_test,EYE,0,147
+internal_test,EYE,1,131
+internal_test,ODIR,0,414
+internal_test,ODIR,1,50
+train,EYE,0,756
+train,EYE,1,672
+train,ODIR,0,1991
+train,ODIR,1,217
+validation,EYE,0,171
+validation,EYE,1,124
+validation,ODIR,0,410
+validation,ODIR,1,37

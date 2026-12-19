@@ -1,0 +1,6 @@
+source_a,source_b,candidate_pairs,unique_source_a_images,unique_source_b_images
+CSDI,EYE,93,93,92
+CSDI,ODIR,4,4,3
+CSDI,RETINA,210,105,210
+EYE,ODIR,1167,1153,1116
+EYE,RETINA,200,100,200

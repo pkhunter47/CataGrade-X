@@ -1,0 +1,21 @@
+{
+  "scope_provenance": "Original scope available",
+  "input": "187 CSDI records, original protocol 19ccd157ba1a",
+  "csdi_discovery": "106/187 exact images matched",
+  "checkpoint_inventory": "0/18 checkpoint pairs found (hash checked on load)",
+  "calibration_all_models": "66 rows, 22/22 groups cover all required seeds",
+  "regression_grade_baseline": "24 rows, 8/8 groups cover all required seeds",
+  "merged_normal_acceptable": "6 rows, 2/2 groups cover all required seeds",
+  "blur_direction": "12 rows, 4/4 groups cover all required seeds",
+  "referral_mc_scores": "48 rows, 16/16 groups cover all required seeds",
+  "gradcam_original_audit": "15 rows, 5/5 groups cover all required seeds",
+  "pooled_bootstrap": "Complete; interval is conditional on the three saved models per arm",
+  "constant_baseline": "Complete using inner training labels per locked fold",
+  "source_overlap": "Counts cover saved perceptual/embedding candidates; exact-copy provenance requires an unfiltered hash manifest",
+  "format_and_labels": "Filename format and observed score frequencies exported; source label resolution and rater agreement require documentation",
+  "fellow_eye_sensitivity": "42 rows, 14/14 groups cover all required seeds",
+  "fellow_eye_audit": "55 candidate stems cross partitions; 25 span train/test; 25 test images excluded",
+  "native_formats": "5520/5601 retained images verified by decoded-pixel hash",
+  "catagrade_fov": "Requires original CSDI images, matching A4 checkpoints and GPU",
+  "single_scale_ablation": "Requires CSDI images, Stage A DG weights, and GPU"
+}

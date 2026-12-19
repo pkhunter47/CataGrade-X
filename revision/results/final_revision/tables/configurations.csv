@@ -1,0 +1,12 @@
+model,backbone,ms,init,ordinal,regression,family
+A0_swin_softmax,swin_tiny_patch4_window7_224.ms_in1k,True,swin_t_erm,False,False,transformer
+A1_swin_softmax_DG,swin_tiny_patch4_window7_224.ms_in1k,True,swin_t_dg,False,False,transformer
+A2_swin_ordinal,swin_tiny_patch4_window7_224.ms_in1k,True,swin_t_erm,True,False,transformer
+A3_swin_joint,swin_tiny_patch4_window7_224.ms_in1k,True,swin_t_erm,True,True,transformer
+A4_swin_joint_DG,swin_tiny_patch4_window7_224.ms_in1k,True,swin_t_dg,True,True,transformer
+B1_resnet50_softmax,resnet50.a1_in1k,False,resnet50_erm,False,False,cnn
+B2_efficientnet_b0_softmax,efficientnet_b0.ra_in1k,False,efficientnet_b0_erm,False,False,cnn
+B3_mobilenetv3_softmax,mobilenetv3_large_100.ra_in1k,False,mobilenetv3_erm,False,False,cnn
+B4_convnext_t_softmax,convnext_tiny.fb_in1k,False,convnext_t_erm,False,False,transformer
+B4o_convnext_t_ordinal,convnext_tiny.fb_in1k,False,convnext_t_erm,True,False,transformer
+B5_vit_b16_softmax,vit_base_patch16_224.augreg_in21k_ft_in1k,False,vit_b16_erm,False,False,transformer

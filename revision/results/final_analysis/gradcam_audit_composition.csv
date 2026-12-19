@@ -1,0 +1,6 @@
+model,records,seeds
+A0_swin_softmax,561,3
+A1_swin_softmax_DG,561,3
+A2_swin_ordinal,561,3
+A3_swin_joint,561,3
+A4_swin_joint_DG,561,3
